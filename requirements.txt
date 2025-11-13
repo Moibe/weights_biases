@@ -1,2 +1,4 @@
 wandb 
 weave
+openai
+pandas
